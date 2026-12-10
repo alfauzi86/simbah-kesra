@@ -13,9 +13,7 @@
     <header class="border-b border-slate-200 bg-white">
         <div class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
             <a href="{{ route('admin.dashboard') }}" class="flex min-w-0 items-center gap-3">
-                <span class="flex h-9 w-9 flex-none items-center justify-center rounded-xl bg-emerald-50 p-1.5 ring-1 ring-emerald-100">
-                    <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-full w-auto">
-                </span>
+                <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-10 w-auto flex-none">
                 <span class="flex min-w-0 flex-col leading-tight">
                     <span class="truncate text-sm font-semibold tracking-tight">Bagian Kesejahteraan Rakyat</span>
                     <span class="truncate text-[10px] font-medium uppercase tracking-[0.16em] text-slate-400">Pemerintah Kabupaten Kediri</span>

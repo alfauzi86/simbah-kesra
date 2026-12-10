@@ -4,9 +4,7 @@
 
 @section('content')
     <div class="mb-8 flex items-center gap-3 lg:hidden">
-        <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 p-2 ring-1 ring-emerald-100">
-            <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-full w-auto">
-        </span>
+        <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-14 w-auto flex-none">
         <span class="flex flex-col leading-tight">
             <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-600">Pemerintah Kabupaten Kediri</span>
             <span class="text-xs font-semibold text-slate-600">Bagian Kesejahteraan Rakyat</span>

@@ -20,10 +20,8 @@
                     <div class="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-white/10 blur-2xl"></div>
                     <div class="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-teal-300/20 blur-3xl"></div>
 
-                    <div class="relative flex items-center gap-3">
-                        <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-white p-2 shadow-lg shadow-emerald-950/20">
-                            <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-full w-auto">
-                        </span>
+                    <div class="relative flex items-center gap-4">
+                        <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-20 w-auto flex-none drop-shadow-[0_12px_30px_rgba(2,44,34,0.5)]">
                         <span class="flex flex-col leading-tight">
                             <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-100/80">Pemerintah Kabupaten Kediri</span>
                             <span class="text-sm font-semibold text-white">Bagian Kesejahteraan Rakyat</span>
