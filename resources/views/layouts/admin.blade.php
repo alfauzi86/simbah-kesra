@@ -13,7 +13,9 @@
     <header class="border-b border-slate-200 bg-white">
         <div class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
             <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-3">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-600 text-sm font-bold text-white">SK</span>
+                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 p-1.5 ring-1 ring-emerald-100">
+                    <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-full w-auto">
+                </span>
                 <span class="flex flex-col leading-tight">
                     <span class="text-sm font-semibold tracking-tight">Simbah Kesra</span>
                     <span class="text-[11px] font-medium uppercase tracking-widest text-slate-400">Administrator</span>
