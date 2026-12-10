@@ -25,8 +25,8 @@
                             <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-full w-auto">
                         </span>
                         <span class="flex flex-col leading-tight">
-                            <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-emerald-100/80">Pemerintah</span>
-                            <span class="text-sm font-semibold text-white">Kabupaten Kediri</span>
+                            <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-100/80">Pemerintah Kabupaten Kediri</span>
+                            <span class="text-sm font-semibold text-white">Bagian Kesejahteraan Rakyat</span>
                         </span>
                     </div>
 
@@ -34,7 +34,7 @@
                         <p class="text-[11px] font-semibold uppercase tracking-[0.24em] text-emerald-200/80">Sistem Informasi</p>
                         <h1 class="mt-3 text-4xl font-semibold tracking-tight text-white">Simbah Kesra</h1>
                         <p class="mt-4 max-w-sm text-sm leading-relaxed text-emerald-50/80">
-                            Portal pengelolaan data bantuan hibah Kabupaten Kediri yang cepat, rapi, dan terpusat.
+                            Portal pengelolaan data bantuan hibah Bagian Kesejahteraan Rakyat Pemerintah Kabupaten Kediri yang cepat, rapi, dan terpusat.
                         </p>
 
                         <ul class="mt-8 space-y-3 text-sm text-emerald-50/90">
@@ -74,7 +74,7 @@
             </div>
 
             <footer class="mt-6 flex flex-col items-center justify-between gap-2 px-1 text-xs text-slate-400 sm:flex-row">
-                <p>&copy; {{ date('Y') }} Pemerintah Kabupaten Kediri</p>
+                <p>&copy; {{ date('Y') }} Bagian Kesejahteraan Rakyat Pemerintah Kabupaten Kediri</p>
                 <p class="flex items-center gap-1.5">
                     <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
                     Hak akses terbatas untuk administrator

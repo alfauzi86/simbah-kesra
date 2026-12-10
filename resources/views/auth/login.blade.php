@@ -8,7 +8,8 @@
             <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-full w-auto">
         </span>
         <span class="flex flex-col leading-tight">
-            <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-emerald-600">Pemerintah Kabupaten Kediri</span>
+            <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-600">Pemerintah Kabupaten Kediri</span>
+            <span class="text-xs font-semibold text-slate-600">Bagian Kesejahteraan Rakyat</span>
             <span class="text-lg font-semibold tracking-tight text-slate-900">Simbah Kesra</span>
         </span>
     </div>
