@@ -11,7 +11,7 @@
 </head>
 <body class="min-h-screen bg-slate-100 font-sans text-slate-900 antialiased">
     <header class="border-b border-slate-200 bg-white">
-        <div class="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
             <a href="{{ route('admin.dashboard') }}" class="flex min-w-0 items-center gap-3">
                 <img src="{{ asset('images/lambang-kabupaten-kediri.svg') }}" alt="Lambang Kabupaten Kediri" class="h-10 w-auto flex-none">
                 <span class="flex min-w-0 flex-col leading-tight">
@@ -39,8 +39,10 @@
         </div>
     </header>
 
-    <main class="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+    <main class="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         @yield('content')
     </main>
+
+    @stack('scripts')
 </body>
 </html>
