@@ -20,6 +20,29 @@
                 </span>
             </a>
 
+            <nav class="hidden items-center gap-1 md:flex">
+                <a
+                    href="{{ route('admin.dashboard') }}"
+                    @class([
+                        'rounded-lg px-3 py-2 text-sm font-medium transition',
+                        'bg-emerald-50 text-emerald-700' => request()->routeIs('admin.dashboard'),
+                        'text-slate-500 hover:bg-slate-50 hover:text-slate-900' => ! request()->routeIs('admin.dashboard'),
+                    ])
+                >
+                    Dashboard
+                </a>
+                <a
+                    href="{{ route('admin.lembaga.index') }}"
+                    @class([
+                        'rounded-lg px-3 py-2 text-sm font-medium transition',
+                        'bg-emerald-50 text-emerald-700' => request()->routeIs('admin.lembaga.*'),
+                        'text-slate-500 hover:bg-slate-50 hover:text-slate-900' => ! request()->routeIs('admin.lembaga.*'),
+                    ])
+                >
+                    Data Lembaga
+                </a>
+            </nav>
+
             <div class="flex items-center gap-3 sm:gap-5">
                 <div class="hidden text-right sm:block">
                     <p class="text-sm font-medium text-slate-700">{{ auth()->user()->name }}</p>
@@ -36,6 +59,31 @@
                     </button>
                 </form>
             </div>
+        </div>
+
+        <div class="border-t border-slate-100 md:hidden">
+            <nav class="mx-auto flex w-full max-w-7xl items-center gap-1 px-4 py-2 sm:px-6 lg:px-8">
+                <a
+                    href="{{ route('admin.dashboard') }}"
+                    @class([
+                        'rounded-lg px-3 py-1.5 text-xs font-medium transition',
+                        'bg-emerald-50 text-emerald-700' => request()->routeIs('admin.dashboard'),
+                        'text-slate-500 hover:bg-slate-50 hover:text-slate-900' => ! request()->routeIs('admin.dashboard'),
+                    ])
+                >
+                    Dashboard
+                </a>
+                <a
+                    href="{{ route('admin.lembaga.index') }}"
+                    @class([
+                        'rounded-lg px-3 py-1.5 text-xs font-medium transition',
+                        'bg-emerald-50 text-emerald-700' => request()->routeIs('admin.lembaga.*'),
+                        'text-slate-500 hover:bg-slate-50 hover:text-slate-900' => ! request()->routeIs('admin.lembaga.*'),
+                    ])
+                >
+                    Data Lembaga
+                </a>
+            </nav>
         </div>
     </header>
 

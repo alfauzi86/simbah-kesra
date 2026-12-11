@@ -15,7 +15,7 @@ final class Rupiah
     }
 
     /**
-     * Format an amount using the shortest readable unit, e.g. "Rp 1,13 M".
+     * Format an amount using the shortest readable unit, e.g. "Rp 1,5 M".
      */
     public static function short(int|float $amount): string
     {
